@@ -1,0 +1,54 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow and Keras artifacts
+*.h5
+*.keras
+*.pb
+*.tflite
+saved_model/
+logs/
+tensorboard/
+
+# Machine learning data and generated model files
+checkpoints/
+*.ckpt
+*.ckpt.*
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Logs and local output
+*.log
+coverage/
+htmlcov/
